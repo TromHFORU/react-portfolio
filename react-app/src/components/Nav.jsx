@@ -22,7 +22,7 @@ function Nav({ searchQuery, setSearchQuery }) {
     <nav className="navbar">
       {/* 1. Left: Brand Logo */}
       <Link to="/" className="nav-logo" onClick={() => setSearchQuery("")}>
-        MyBrand
+        RomanThapa
       </Link>
 
       {/* 2. Center: Navigation Links */}

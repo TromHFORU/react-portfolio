@@ -6,7 +6,7 @@ function Footer() {
     <footer className="footer">
       <div className="footer-content">
         <p className="footer-copy">
-          © {new Date().getFullYear()} MyBrand. All rights reserved.
+          © {new Date().getFullYear()} RomanThapa. All rights reserved.
         </p>
 
         <div className="footer-links">

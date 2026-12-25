@@ -1,6 +1,6 @@
 .footer {
   background-color: #0f172a;
-  border-top: 1px solid #334155;
+  border-top: 1px solid rgba(51, 65, 85, 0.6);
   color: #94a3b8;
   padding: 1.5rem 2rem;
 }
@@ -9,22 +9,36 @@
   max-width: 1100px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 1fr auto 1fr; /* Empty left space, centered copy, right links */
+  grid-template-columns: 1fr auto 1fr; /* Brand, Copy, Links */
   align-items: center;
   gap: 1rem;
 }
 
+.footer-logo {
+  justify-self: start;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #f8fafc;
+  text-decoration: none;
+}
+
+.footer-logo span {
+  color: #38bdf8;
+}
+
 .footer-copy {
-  grid-column: 2; /* Places copyright in the middle column */
   justify-self: center;
-  font-size: 0.9rem;
+  font-size: 0.875rem;
+  color: #64748b;
   margin: 0;
 }
 
 .footer-links {
-  grid-column: 3; /* Places links in the right column */
   justify-self: end;
   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 1.5rem;
 }
 
@@ -32,6 +46,7 @@
   color: #94a3b8;
   text-decoration: none;
   font-size: 0.9rem;
+  font-weight: 500;
   transition: color 0.2s ease;
 }
 
@@ -39,11 +54,21 @@
   color: #38bdf8;
 }
 
-/* Stack cleanly on small mobile screens */
-@media (max-width: 640px) {
+/* Match the 768px breakpoint used in Nav.css */
+@media (max-width: 768px) {
+  .footer {
+    padding: 1.5rem 1.25rem;
+  }
+
   .footer-content {
     display: flex;
     flex-direction: column;
     text-align: center;
+    gap: 1rem;
+  }
+
+  .footer-links {
+    justify-content: center;
+    gap: 1.25rem;
   }
 }

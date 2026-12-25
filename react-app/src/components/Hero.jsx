@@ -5,18 +5,19 @@ function Hero() {
   return (
     <section className="hero">
       <div className="hero-content">
-        <span className="hero-badge">Welcome to My Website</span>
+        <span className="hero-badge">React.js Developer</span>
         <h1 className="hero-title">
-          Building Modern & Responsive Web Experiences
+          Hi, I'm Roman. I build{" "}
+          <span className="hero-accent">fast, modern</span> React apps.
         </h1>
         <p className="hero-subtitle">
-          Explore my projects, learn more about what I do, or get in touch to
-          start building something great together.
+          Frontend developer focused on clean code, responsive interfaces, and
+          turning ideas into smooth web experiences.
         </p>
 
         <div className="hero-buttons">
-          <Link to="/about" className="btn-primary">
-            Learn More
+          <Link to="/projects" className="btn-primary">
+            View Projects
           </Link>
           <Link to="/contact" className="btn-secondary">
             Contact Me

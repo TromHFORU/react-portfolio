@@ -1,0 +1,109 @@
+.navbar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr; /* Left, Center, Right */
+  align-items: center;
+  padding: 0.9rem 2rem;
+  background-color: #1e293b;
+  color: #f8fafc;
+  position: relative;
+}
+
+/* 1. Left: Brand Logo */
+.nav-logo {
+  justify-self: start;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+/* 2. Center: Navigation Links */
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  color: #f8fafc;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-list a:hover {
+  background-color: #334155;
+  color: #38bdf8;
+}
+
+/* 3. Right: Search Bar + Mobile Button */
+.nav-right {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-search input {
+  width: 220px;
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background-color: #0f172a;
+  color: #f8fafc;
+  outline: none;
+}
+
+.nav-search input:focus {
+  border-color: #38bdf8;
+}
+
+/* Hide Hamburger on Desktop */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #f8fafc;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+/* Mobile Responsive Layout */
+@media (max-width: 768px) {
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-search input {
+    width: 150px;
+  }
+
+  .nav-list {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #1e293b;
+    padding: 1rem 2rem;
+    gap: 1rem;
+    border-top: 1px solid #334155;
+    z-index: 10;
+  }
+
+  .nav-list.active {
+    display: flex;
+  }
+}
